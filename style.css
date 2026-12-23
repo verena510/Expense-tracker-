@@ -12,7 +12,11 @@ button {
   background: blue;
   color: white;
 }
-
+h1 { 
+  font-size: 48px;
+  color: #E68A5C;
+    text-align: center;
+}
 h3 {
   background: lightblue;
   padding: 15px;
@@ -31,7 +35,7 @@ h3 {
   border-radius: 15px;
   font-size: 22px;
 }
-.money-bg } 
+.money-bg { 
 position: fixed;
 top: 10%;
 left: 0;

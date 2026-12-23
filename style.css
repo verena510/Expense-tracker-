@@ -17,3 +17,33 @@ h3 {
   background: lightblue;
   padding: 15px;
 }
+input, button {
+  width: 100%;
+  padding: 16px;
+  margin: 10px 0;
+  border-radius: 15px;
+  font-size: 18px;
+  box-sizing: border-box;
+}
+h3 { 
+  background: lightblue;
+  padding: 20px;
+  border-radius: 15px;
+  font-size: 22px;
+}
+.money-bg } 
+position: fixed;
+top: 10%;
+left: 0;
+width: 100%;
+font-size: 40px;
+opacity: 0.25;
+z-index: -1;
+text-align: center;
+animation: floatMoney 3s infinite alternate;
+}
+
+@keyframes floatMoney {
+  from{ transform: translateY(0px);}
+        to { transform: translateY(25px);
+           }

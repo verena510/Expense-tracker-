@@ -1,0 +1,19 @@
+body {
+  max-width: 400px;
+  margin: auto;
+  font-family: Arial;
+}
+input, button { 
+  width: 100%;
+  padding: 12px;
+  margin: 8px 0;
+}
+button {
+  background: blue;
+  color: white;
+}
+
+h3 {
+  background: lightblue;
+  padding: 15px;
+}

@@ -1,0 +1,15 @@
+<html>
+  <head>
+    <title>spendwise</title>
+  </head>
+  <body>
+    <h1>spendwise</h1>
+    <input type="text" id="item" placeholder="what you bought">
+    <input type="number" id="price">
+      <input type="date" id="date">
+      <button id="add-btn">Add Expense</button>
+    <h3>Today'total:<span id="today-total">0</span></h3>
+    <h3>Month's total:<span id="month-total">0</span></h3>
+    <ul id="expense-list"></ul>
+  </body>
+</html>
